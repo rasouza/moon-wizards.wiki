@@ -5,3 +5,20 @@
 * [Ataques](https://github.com/rasouza/moon-wizards/wiki/Como-implementar-Ataques)
 
 > Lembrando que todas essas funcionalidade não são fixas! Podemos alterar e incrementar como quisermos conforme o andamento do jogo!
+
+# O que falta fazer
+
+### Prioridade
+
+ - Implementar mecânica do AttackBarrier
+ - Implementar mecânica do AttackIce
+ - Criar Attack4 (Lightning acho)
+ - Produzir a Arena (tileset)
+ - Fazer inimigos morrerem
+ - Resolver Issues do github
+
+### Side-quests
+
+ - Criar Enemy3
+ - Criar Enemy4
+ - Criar GUI (Barra de HP, Fase da Lua, Ícone dos ataques, etc.)
