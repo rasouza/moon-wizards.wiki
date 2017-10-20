@@ -22,6 +22,7 @@
  - Criar Enemy3
  - Criar Enemy4
  - Criar GUI (Barra de HP, Fase da Lua, Ícone dos ataques, etc.)
+ - Criar Menu principal (pouca EXP, nem vale a pena)
 
 ### Até a entrega final
 
