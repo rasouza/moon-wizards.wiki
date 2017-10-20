@@ -20,6 +20,8 @@ Seguindo o exemplo do `AttackBurn`:
 
 ![AttackBurn](https://image.prntscr.com/image/9mrhMWKgRyOq3eFjTYn2Zw.png)
 
+### Explicação
+
 * Todo ataque deve herdar `BaseAttack.gd`
 * O Burn tem uma característica específica sobre a animação inicial: existe uma animação incial e uma outra que deve ser mantida enquanto o jogador pressiona o botão do mouse, então implementou `attack()` para modificar essa característica
 
