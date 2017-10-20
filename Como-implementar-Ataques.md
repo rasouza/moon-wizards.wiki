@@ -12,7 +12,7 @@ Pode ser que os ataques tenham particularidades diferentes do normal, sendo assi
 * `Vector2 attack_dir`: vetor unitário que sai do player em direção ao clique do mouse indicando a direção do ataque (herdado de `BaseAttack.gd`)
 * `int RANGE`: distância em que o ataque é iniciado (herdado de `BaseAttack.gd`)
 * `int DAMAGE`: quantidade de dano do ataque
-* `Array player`: `player[0]` retorna a instância do jogador onde pode ser alterado seus atributos (herdado de `BaseAttack.gd`) **importante!**
+* **[!]** `Array player`: `player[0]` retorna a instância do jogador onde pode ser alterado seus atributos (herdado de `BaseAttack.gd`)
 
 ## Exemplo
 
