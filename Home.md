@@ -15,7 +15,7 @@
  - Criar Attack4 (Lightning acho)
  - Produzir a Arena (tileset)
  - Fazer inimigos morrerem
- - Resolver [Issues](https://github.com/rasouza/moon-wizards/issues)do github
+ - Resolver [Issues](https://github.com/rasouza/moon-wizards/issues) do github
 
 ### Side-quests
 
