@@ -31,3 +31,4 @@
  - Implementar Health Potion
  - Criar Boss1
  - (talvez) colocar algum som
+ - Criar cenários
