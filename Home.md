@@ -22,3 +22,12 @@
  - Criar Enemy3
  - Criar Enemy4
  - Criar GUI (Barra de HP, Fase da Lua, Ícone dos ataques, etc.)
+
+### Até a entrega final
+
+ - Fases da lua
+ - Sistema de diálogo
+ - Sistema de escolhas
+ - Implementar Health Potion
+ - Criar Boss1
+ - (talvez) colocar algum som
