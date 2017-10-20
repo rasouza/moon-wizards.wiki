@@ -5,7 +5,7 @@ Pode ser que os ataques tenham particularidades diferentes do normal, sendo assi
 * `attack()`: É chamada uma vez quando o player inicia o ataque, geralmente iniciando animações e alterando estados
 * `stop()`: É chamada uma vez quando o player termina o ataque, escondendo animações e alterando estados
 * `attack_loop(delta)`: É chamado a cada frame enquanto o ataque está sendo executado
-* **[!]** `hit(enemy)`: É chamado toda vez que o ataque acerta um inimigo (aqui retira-se HP do inimigo, por exemplo)
+* **[!]** `hit(enemy)`: É chamado toda vez que o ataque acerta um inimigo
 
 ## Propriedades
 
