@@ -1,5 +1,5 @@
 # Como implementar
 
-* Inimigos
+* [Inimigos](https://github.com/rasouza/moon-wizards/wiki/Como-implementar-Inimigo)
 * [Ataques](https://github.com/rasouza/moon-wizards/wiki/Como-implementar-Ataques)
 * Mecânica
