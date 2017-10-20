@@ -17,4 +17,4 @@ Os inimigos podem se comportar de diferentes maneiras, então alguns métodos e 
 
 ![](https://image.prntscr.com/image/lttkpw-CSNKk5vEMYCbMhw.png)
 
-* `Bat` não tem nenhuma característica específica, portanto ao colidir com o player retira `DAMAGE` do `HP` do player
+* `Bat` não tem nenhuma característica específica, portanto não implementa nada, seu código automaticamente ao colidir com o player retira `DAMAGE` do `HP` do player sem escrever nenhuma linha de código **[!]**
