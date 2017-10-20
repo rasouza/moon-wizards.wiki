@@ -2,7 +2,7 @@ Os inimigos podem se comportar de diferentes maneiras, então alguns métodos e 
 
 ## Métodos
 
-* `hit(player)`: É chamado toda vez que colide com o jogador
+* **[!]** `hit(player)`: É chamado toda vez que colide com o jogador
 * `get_hit(attack)`: É possível que o inimigo reaja diferente quando toma um ataque. Este método é chamando quando isso acontece
 
 ## Propriedades
