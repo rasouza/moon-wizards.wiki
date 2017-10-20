@@ -25,6 +25,8 @@ Seguindo o exemplo do `AttackBurn`:
 
 ![](https://image.prntscr.com/image/LafsAZpLS3OsEbpd_N8DLA.png)
 
+> O `_on_Animation_finished()` é apenas uma função auxiliar do `attack()`
+
 * Enquanto o botão do mouse é pressionado, seu ataque deve seguir esta direção, portanto implementou `attack_loop(delta)` para que siga o mouse enquanto o ataque está ativo
 
 ![](https://image.prntscr.com/image/L23SabrzQDauQeuu2yH4Bw.png)
