@@ -30,5 +30,6 @@
  - Sistema de escolhas
  - Implementar Health Potion
  - Criar Boss1
- - (talvez) colocar algum som
  - Criar cenários
+ - (talvez) colocar algum som
+
